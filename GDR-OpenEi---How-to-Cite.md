@@ -1,0 +1,1 @@
+This page is about the nomenclature to cite the available datasets in USGS's Geothermal Data Repository OpenEi
